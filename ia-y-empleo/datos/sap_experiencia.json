@@ -1,0 +1,34 @@
+[
+ {
+  "perfil": "SAP",
+  "ofertas": 130,
+  "hasta_2": 17,
+  "mas_de_5": 38,
+  "hasta_2_pct": 13.1,
+  "mas_de_5_pct": 29.2
+ },
+ {
+  "perfil": "Java",
+  "ofertas": 174,
+  "hasta_2": 27,
+  "mas_de_5": 48,
+  "hasta_2_pct": 15.5,
+  "mas_de_5_pct": 27.6
+ },
+ {
+  "perfil": "Python",
+  "ofertas": 211,
+  "hasta_2": 47,
+  "mas_de_5": 33,
+  "hasta_2_pct": 22.3,
+  "mas_de_5_pct": 15.6
+ },
+ {
+  "perfil": "Todo el empleo informático",
+  "ofertas": 1574,
+  "hasta_2": 391,
+  "mas_de_5": 313,
+  "hasta_2_pct": 24.8,
+  "mas_de_5_pct": 19.9
+ }
+]

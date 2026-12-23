@@ -1,0 +1,37 @@
+[
+ {
+  "tema": "Consultores funcionales",
+  "dato": "De 10.000 a casi 14.000 ofertas al año",
+  "fuente": "Experis, en un foro de UNIR",
+  "limite": "Cifra de un ponente, sin método publicado.",
+  "url": "https://www.unir.net/revista/ingenieria/certificacion-sap-se-consolida-motor-empleabilidad-economia-digital/"
+ },
+ {
+  "tema": "Usuarios de SAP (finanzas, logística, contabilidad)",
+  "dato": "De 26.000 a más de 31.000 ofertas al año, en tres años",
+  "fuente": "Experis, en un foro de UNIR",
+  "limite": "Son puestos de administración que piden SAP, no de informática.",
+  "url": "https://www.unir.net/revista/ingenieria/certificacion-sap-se-consolida-motor-empleabilidad-economia-digital/"
+ },
+ {
+  "tema": "Tiempo para cubrir una vacante",
+  "dato": "59 días de media",
+  "fuente": "Experis, SAP y AUSAPE, mayo de 2026",
+  "limite": "Los autores tienen interés comercial en que se formen y contraten perfiles SAP.",
+  "url": "https://www.manpowergroup.es/notas-de-prensa/la-demanda-de-profesionales-sap-supera-las-45.000-vacantes-para-2027-mientras-la-oferta-no-logra-seguir-el-ritmo"
+ },
+ {
+  "tema": "Entrada sin experiencia",
+  "dato": "Un tercio de las incorporaciones de Minsait en el último año no tenía experiencia en SAP, pero sí certificación",
+  "fuente": "Minsait, en un foro de UNIR",
+  "limite": "Es una sola empresa.",
+  "url": "https://www.unir.net/revista/ingenieria/certificacion-sap-se-consolida-motor-empleabilidad-economia-digital/"
+ },
+ {
+  "tema": "IA dentro de SAP",
+  "dato": "Joule for Consultants ahorra hasta 1,5 horas al día por consultor",
+  "fuente": "SAP, diciembre de 2025",
+  "limite": "Lo dice el fabricante, con pruebas piloto. No mide empleo.",
+  "url": "https://news.sap.com/sea/2025/12/consulting-in-the-age-of-ai-how-sap-is-supercharging-the-way-our-partners-work/"
+ }
+]
