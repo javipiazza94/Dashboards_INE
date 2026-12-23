@@ -1,0 +1,97 @@
+[
+ {
+  "trimestre": "2022T1",
+  "informacion": 134.7,
+  "construccion": 127.1
+ },
+ {
+  "trimestre": "2022T2",
+  "informacion": 136.8,
+  "construccion": 140
+ },
+ {
+  "trimestre": "2022T3",
+  "informacion": 150,
+  "construccion": 127.1
+ },
+ {
+  "trimestre": "2022T4",
+  "informacion": 144.7,
+  "construccion": 120.7
+ },
+ {
+  "trimestre": "2023T1",
+  "informacion": 150.2,
+  "construccion": 116.2
+ },
+ {
+  "trimestre": "2023T2",
+  "informacion": 181,
+  "construccion": 124.5
+ },
+ {
+  "trimestre": "2023T3",
+  "informacion": 184,
+  "construccion": 122.8
+ },
+ {
+  "trimestre": "2023T4",
+  "informacion": 192.5,
+  "construccion": 132.4
+ },
+ {
+  "trimestre": "2024T1",
+  "informacion": 182.1,
+  "construccion": 136
+ },
+ {
+  "trimestre": "2024T2",
+  "informacion": 182.6,
+  "construccion": 153
+ },
+ {
+  "trimestre": "2024T3",
+  "informacion": 189.7,
+  "construccion": 163.4
+ },
+ {
+  "trimestre": "2024T4",
+  "informacion": 184.3,
+  "construccion": 148.8
+ },
+ {
+  "trimestre": "2025T1",
+  "informacion": 185.4,
+  "construccion": 147.6
+ },
+ {
+  "trimestre": "2025T2",
+  "informacion": 196.1,
+  "construccion": 164.2
+ },
+ {
+  "trimestre": "2025T3",
+  "informacion": 192.9,
+  "construccion": 183.6
+ },
+ {
+  "trimestre": "2025T4",
+  "informacion": 172.1,
+  "construccion": 164.4
+ },
+ {
+  "trimestre": "2026T1",
+  "informacion": 149.6,
+  "construccion": 175.1
+ },
+ {
+  "trimestre": "2026T2",
+  "informacion": 160.5,
+  "construccion": 182
+ },
+ {
+  "trimestre": "2026T3",
+  "informacion": 173.1,
+  "construccion": 203.4
+ }
+]

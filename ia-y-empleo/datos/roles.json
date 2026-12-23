@@ -1,0 +1,58 @@
+[
+ {
+  "rol": "AI Engineer",
+  "dato": "3.311 ofertas, 21 veces más que en 2023",
+  "periodo": "Enero a septiembre de 2026",
+  "fuente": "Manfred",
+  "url": "https://www.getmanfred.com/tech-career-report"
+ },
+ {
+  "rol": "Forward Deployed Engineer",
+  "dato": "273 ofertas, casi todas en inglés",
+  "periodo": "2026",
+  "fuente": "Manfred",
+  "url": "https://www.getmanfred.com/tech-career-report"
+ },
+ {
+  "rol": "Puestos con IA en el título",
+  "dato": "Del 1,5 % al 10,5 % de las ofertas tecnológicas",
+  "periodo": "2023 a 2026",
+  "fuente": "Manfred",
+  "url": "https://www.getmanfred.com/tech-career-report"
+ },
+ {
+  "rol": "Machine Learning Engineer",
+  "dato": "173 ofertas en 30 días",
+  "periodo": "Noviembre de 2026",
+  "fuente": "Shakers",
+  "url": "https://blog.shakersworks.com/informe-mercado-tech-espana-noviembre-2026"
+ },
+ {
+  "rol": "Especialistas en IA",
+  "dato": "4.500 ofertas, un 60,1 % más",
+  "periodo": "2025",
+  "fuente": "IndesIA y TalentHackers",
+  "url": "https://www.computing.es/noticias/el-mercado-de-data-e-ia-en-espana-supera-los-164-000-especialistas-pero-afronta-un-deficit-de-cobertura-del-40/"
+ },
+ {
+  "rol": "Especialistas en datos, incluido el Data Scientist",
+  "dato": "29.500 ofertas, un 3,5 % más",
+  "periodo": "2025",
+  "fuente": "IndesIA y TalentHackers",
+  "url": "https://www.computing.es/noticias/el-mercado-de-data-e-ia-en-espana-supera-los-164-000-especialistas-pero-afronta-un-deficit-de-cobertura-del-40/"
+ },
+ {
+  "rol": "Diseñador de sistemas inteligentes",
+  "dato": "351 % más de ofertas",
+  "periodo": "2024 a 2025",
+  "fuente": "DigitalES",
+  "url": "https://www.digitales.es/empleos-emergentes-2026/"
+ },
+ {
+  "rol": "Ingeniero de automatización",
+  "dato": "Sin dato fiable para España",
+  "periodo": "",
+  "fuente": "",
+  "url": ""
+ }
+]

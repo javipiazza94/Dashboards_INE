@@ -1,0 +1,26 @@
+[
+ {
+  "estudio": "Fedea y BBVA Research, septiembre de 2026",
+  "resultado": "El empleo crece desde 2022 en todos los niveles de exposición a la IA, y más en los más expuestos.",
+  "limite": "Es descriptivo, no prueba causas.",
+  "url": "https://documentos.fedea.net/pubs/ap/2026/ap2026-22.pdf"
+ },
+ {
+  "estudio": "IEB, Universitat de Barcelona, 2026",
+  "resultado": "Por cada 10 puntos más de exposición, el paro registrado sube un 1,2 % tras ChatGPT. En los contratos no hay efecto claro.",
+  "limite": "El efecto posterior a 2024 (1,7 %) no es estadísticamente significativo. Documento sin revisión por pares.",
+  "url": "https://ieb.ub.edu/wp-content/uploads/2026/09/Doc2026-17_Act_ok.pdf"
+ },
+ {
+  "estudio": "Banco de España, 2026",
+  "resultado": "El 89 % de las empresas que usan IA no nota cambios en su plantilla. Cerca del 6 % la aumentó y otro 6 % la redujo.",
+  "limite": "Es lo que declaran las empresas. Entre las grandes, el 24 % prevé reducirla en tres años y el 18 % ampliarla.",
+  "url": "https://www.bde.es/wbe/es/noticias-eventos/blog/asi-adoptan-la-ia-las-empresas-espanolas-como-ven-el-impacto-actual-y-a-futuro.html"
+ },
+ {
+  "estudio": "INE, encuesta TIC en empresas, 2026",
+  "resultado": "Usa IA el 33,6 % de las empresas de 10 o más empleados (21,1 % en 2025): servicios 38,2 %, industria 29,1 %, construcción 22,6 %.",
+  "limite": "Mide uso, no efecto en el empleo.",
+  "url": "https://noticias.ai/ine-empresas-espanolas-uso-inteligencia-artificial-2026"
+ }
+]

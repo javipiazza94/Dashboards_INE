@@ -1,0 +1,32 @@
+[
+ {
+  "perfil": "Programadores júnior",
+  "fuente": "DigitalES e InfoJobs",
+  "periodo": "2025 a 2026",
+  "cambio": -33
+ },
+ {
+  "perfil": "Perfiles digitales júnior",
+  "fuente": "Mobile World Capital",
+  "periodo": "2024 a 2025",
+  "cambio": -25.2
+ },
+ {
+  "perfil": "Perfiles digitales intermedios",
+  "fuente": "Mobile World Capital",
+  "periodo": "2024 a 2025",
+  "cambio": 9.3
+ },
+ {
+  "perfil": "Programadores sénior",
+  "fuente": "DigitalES e InfoJobs",
+  "periodo": "2025 a 2026",
+  "cambio": 13
+ },
+ {
+  "perfil": "Perfiles digitales sénior",
+  "fuente": "Mobile World Capital",
+  "periodo": "2024 a 2025",
+  "cambio": 15.4
+ }
+]

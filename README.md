@@ -6,6 +6,7 @@ Proyecto personal, sin relación con el INE.
 
 | Dashboard | Carpeta |
 |---|---|
+| IA y empleo en España 2022-2026 | [`ia-y-empleo/`](ia-y-empleo/) |
 | Umbral fiscal de la inmigración en España | [`umbral-fiscal-inmigracion/`](umbral-fiscal-inmigracion/) |
 
 ## Añadir otro
