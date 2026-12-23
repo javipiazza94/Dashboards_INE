@@ -2,7 +2,7 @@
 
 Cuánto tendría que ganar un inmigrante en España para que sus impuestos y cotizaciones cubran el gasto público que se le imputa, con mapa por provincias, supuestos ajustables y simulador.
 
-**Página:** https://javipiazza94.github.io/umbral-fiscal-inmigracion/umbral-fiscal-inmigracion/
+**Página:** https://javipiazza94.github.io/Dashboards_INE/umbral-fiscal-inmigracion/
 
 Es un modelo contable, no un dato oficial. En el escenario central el umbral sale en unos 41.900 € brutos al año. Según los supuestos va de unos 8.000 a 54.000 €. La metodología, los límites y las fuentes están al final de la página.
 

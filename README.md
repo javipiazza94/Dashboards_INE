@@ -1,6 +1,8 @@
 # Dashboards de datos
 
-Dashboards interactivos con datos públicos, publicados con GitHub Pages.
+Dashboards interactivos con datos públicos, publicados con GitHub Pages: https://javipiazza94.github.io/Dashboards_INE/
+
+Proyecto personal, sin relación con el INE.
 
 | Dashboard | Carpeta |
 |---|---|
