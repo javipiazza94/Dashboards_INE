@@ -1,0 +1,163 @@
+[
+ {
+  "ocupacion": "Dependientes de comercio",
+  "ocupados": 997769,
+  "pct_extranjeros": 10.6,
+  "extranjeros": 105764,
+  "salario_medio": 18919
+ },
+ {
+  "ocupacion": "Docentes",
+  "ocupados": 976135,
+  "pct_extranjeros": 2.5,
+  "extranjeros": 24403,
+  "salario_medio": 40555
+ },
+ {
+  "ocupacion": "Camareros y cocineros asalariados",
+  "ocupados": 930721,
+  "pct_extranjeros": 24.0,
+  "extranjeros": 223373,
+  "salario_medio": 18919
+ },
+ {
+  "ocupacion": "Profesionales de la salud",
+  "ocupados": 799720,
+  "pct_extranjeros": 3.9,
+  "extranjeros": 31189,
+  "salario_medio": 40555
+ },
+ {
+  "ocupacion": "Conductores",
+  "ocupados": 717544,
+  "pct_extranjeros": 12.7,
+  "extranjeros": 91128,
+  "salario_medio": 24741
+ },
+ {
+  "ocupacion": "Personal de limpieza",
+  "ocupados": 699915,
+  "pct_extranjeros": 16.4,
+  "extranjeros": 114786,
+  "salario_medio": 16063
+ },
+ {
+  "ocupacion": "Obras de construcción",
+  "ocupados": 618496,
+  "pct_extranjeros": 19.2,
+  "extranjeros": 118751,
+  "salario_medio": 24445
+ },
+ {
+  "ocupacion": "Administrativos sin atención al público",
+  "ocupados": 598185,
+  "pct_extranjeros": 4.4,
+  "extranjeros": 26320,
+  "salario_medio": 29919
+ },
+ {
+  "ocupacion": "Administrativos con atención al público",
+  "ocupados": 565929,
+  "pct_extranjeros": 6.6,
+  "extranjeros": 37351,
+  "salario_medio": 23138
+ },
+ {
+  "ocupacion": "Agentes comerciales",
+  "ocupados": 546659,
+  "pct_extranjeros": 9.4,
+  "extranjeros": 51386,
+  "salario_medio": 34917
+ },
+ {
+  "ocupacion": "Cuidados en servicios de salud",
+  "ocupados": 531978,
+  "pct_extranjeros": 5.3,
+  "extranjeros": 28195,
+  "salario_medio": 19480
+ },
+ {
+  "ocupacion": "Ciencias, matemáticas e ingeniería",
+  "ocupados": 482385,
+  "pct_extranjeros": 6.4,
+  "extranjeros": 30873,
+  "salario_medio": 45514
+ },
+ {
+  "ocupacion": "Organización y comercialización",
+  "ocupados": 465762,
+  "pct_extranjeros": 5.8,
+  "extranjeros": 27014,
+  "salario_medio": 45514
+ },
+ {
+  "ocupacion": "Protección y seguridad",
+  "ocupados": 457336,
+  "pct_extranjeros": 2.2,
+  "extranjeros": 10061,
+  "salario_medio": 35621
+ },
+ {
+  "ocupacion": "Servicios personales",
+  "ocupados": 436738,
+  "pct_extranjeros": 14.2,
+  "extranjeros": 62017,
+  "salario_medio": 19480
+ },
+ {
+  "ocupacion": "Contables y financieros",
+  "ocupados": 432848,
+  "pct_extranjeros": 8.8,
+  "extranjeros": 38091,
+  "salario_medio": 29919
+ },
+ {
+  "ocupacion": "Peones agrarios y de pesca",
+  "ocupados": 409847,
+  "pct_extranjeros": 40.4,
+  "extranjeros": 165578,
+  "salario_medio": 22030
+ },
+ {
+  "ocupacion": "Peones de industria",
+  "ocupados": 394750,
+  "pct_extranjeros": 16.3,
+  "extranjeros": 64344,
+  "salario_medio": 22030
+ },
+ {
+  "ocupacion": "Apoyo jurídico, social y cultural",
+  "ocupados": 378516,
+  "pct_extranjeros": 5.6,
+  "extranjeros": 21197,
+  "salario_medio": 34917
+ },
+ {
+  "ocupacion": "Apoyo a la gestión administrativa",
+  "ocupados": 356414,
+  "pct_extranjeros": 7.6,
+  "extranjeros": 27087,
+  "salario_medio": 34917
+ },
+ {
+  "ocupacion": "Técnicos de ciencias e ingeniería",
+  "ocupados": 335126,
+  "pct_extranjeros": 4.6,
+  "extranjeros": 15416,
+  "salario_medio": 34917
+ },
+ {
+  "ocupacion": "Empleados domésticos",
+  "ocupados": 317033,
+  "pct_extranjeros": 43.4,
+  "extranjeros": 137592,
+  "salario_medio": 16063
+ },
+ {
+  "ocupacion": "Mecánicos de maquinaria",
+  "ocupados": 308044,
+  "pct_extranjeros": 10.0,
+  "extranjeros": 30804,
+  "salario_medio": 27531
+ }
+]

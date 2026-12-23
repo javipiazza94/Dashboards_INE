@@ -1,0 +1,130 @@
+[
+ {
+  "nacionalidad": "Marruecos",
+  "grupo_salarial": "África",
+  "residentes": 1003312,
+  "afiliados": 447000,
+  "afiliados_100": 44.6,
+  "salario_grupo": 20032
+ },
+ {
+  "nacionalidad": "Colombia",
+  "grupo_salarial": "América",
+  "residentes": 746700,
+  "afiliados": 399000,
+  "afiliados_100": 53.4,
+  "salario_grupo": 19906
+ },
+ {
+  "nacionalidad": "Rumanía",
+  "grupo_salarial": "UE",
+  "residentes": 602827,
+  "afiliados": 340000,
+  "afiliados_100": 56.4,
+  "salario_grupo": 27846
+ },
+ {
+  "nacionalidad": "Venezuela",
+  "grupo_salarial": "América",
+  "residentes": 424694,
+  "afiliados": 251000,
+  "afiliados_100": 59.1,
+  "salario_grupo": 19906
+ },
+ {
+  "nacionalidad": "Italia",
+  "grupo_salarial": "UE",
+  "residentes": 361083,
+  "afiliados": 219000,
+  "afiliados_100": 60.7,
+  "salario_grupo": 27846
+ },
+ {
+  "nacionalidad": "Perú",
+  "grupo_salarial": "América",
+  "residentes": 293790,
+  "afiliados": 151000,
+  "afiliados_100": 51.4,
+  "salario_grupo": 19906
+ },
+ {
+  "nacionalidad": "Reino Unido",
+  "grupo_salarial": "Resto de Europa",
+  "residentes": 265308,
+  "afiliados": 66200,
+  "afiliados_100": 25.0,
+  "salario_grupo": 25673
+ },
+ {
+  "nacionalidad": "China",
+  "grupo_salarial": "Asia",
+  "residentes": 249568,
+  "afiliados": 140000,
+  "afiliados_100": 56.1,
+  "salario_grupo": 20568
+ },
+ {
+  "nacionalidad": "Ucrania",
+  "grupo_salarial": "Resto de Europa",
+  "residentes": 212169,
+  "afiliados": 85100,
+  "afiliados_100": 40.1,
+  "salario_grupo": 25673
+ },
+ {
+  "nacionalidad": "Honduras",
+  "grupo_salarial": "América",
+  "residentes": 176480,
+  "afiliados": 87000,
+  "afiliados_100": 49.3,
+  "salario_grupo": 19906
+ },
+ {
+  "nacionalidad": "Argentina",
+  "grupo_salarial": "América",
+  "residentes": 150365,
+  "afiliados": 81400,
+  "afiliados_100": 54.1,
+  "salario_grupo": 19906
+ },
+ {
+  "nacionalidad": "Ecuador",
+  "grupo_salarial": "América",
+  "residentes": 133983,
+  "afiliados": 84700,
+  "afiliados_100": 63.2,
+  "salario_grupo": 19906
+ },
+ {
+  "nacionalidad": "Paraguay",
+  "grupo_salarial": "América",
+  "residentes": 129848,
+  "afiliados": 78400,
+  "afiliados_100": 60.4,
+  "salario_grupo": 19906
+ },
+ {
+  "nacionalidad": "Pakistán",
+  "grupo_salarial": "Asia",
+  "residentes": 127357,
+  "afiliados": 67800,
+  "afiliados_100": 53.2,
+  "salario_grupo": 20568
+ },
+ {
+  "nacionalidad": "Portugal",
+  "grupo_salarial": "UE",
+  "residentes": 112781,
+  "afiliados": 72000,
+  "afiliados_100": 63.8,
+  "salario_grupo": 27846
+ },
+ {
+  "nacionalidad": "Senegal",
+  "grupo_salarial": "África",
+  "residentes": 112774,
+  "afiliados": 82000,
+  "afiliados_100": 72.7,
+  "salario_grupo": 20032
+ }
+]

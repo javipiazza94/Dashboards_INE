@@ -1,0 +1,67 @@
+[
+ {
+  "partida": "Servicios generales, sin deuda ni investigación básica",
+  "millones": 44394,
+  "trato": "compartido"
+ },
+ {
+  "partida": "Orden público y seguridad",
+  "millones": 28628,
+  "trato": "compartido"
+ },
+ {
+  "partida": "Asuntos económicos",
+  "millones": 80908,
+  "trato": "compartido"
+ },
+ {
+  "partida": "Medio ambiente",
+  "millones": 15539,
+  "trato": "compartido"
+ },
+ {
+  "partida": "Vivienda y servicios comunitarios",
+  "millones": 7613,
+  "trato": "compartido"
+ },
+ {
+  "partida": "Ocio y cultura",
+  "millones": 19193,
+  "trato": "compartido"
+ },
+ {
+  "partida": "Defensa",
+  "millones": 14233,
+  "trato": "fijo"
+ },
+ {
+  "partida": "Intereses y operaciones de deuda",
+  "millones": 39644,
+  "trato": "fijo"
+ },
+ {
+  "partida": "Investigación básica",
+  "millones": 8513,
+  "trato": "fijo"
+ },
+ {
+  "partida": "Desempleo",
+  "millones": 24077,
+  "trato": "adulto"
+ },
+ {
+  "partida": "Enfermedad e incapacidad",
+  "millones": 44019,
+  "trato": "adulto"
+ },
+ {
+  "partida": "Exclusión social, vivienda y otros",
+  "millones": 13662,
+  "trato": "habitante"
+ },
+ {
+  "partida": "Familia e hijos",
+  "millones": 15294,
+  "trato": "hijo"
+ }
+]
