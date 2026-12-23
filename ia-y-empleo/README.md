@@ -1,6 +1,6 @@
 # IA y empleo en España 2022-2026
 
-Empleo por ocupación, edad y sector desde 2022, según la exposición de cada puesto a la IA generativa.
+Empleo por ocupación, edad y sector desde 2022, según la exposición de cada puesto a la IA generativa. Incluye ofertas y experiencia pedida en 25 puestos de informática (Tecnoempleo, InfoJobs e Indeed, 23 de diciembre de 2026) y un apartado sobre SAP.
 
 **Página:** https://javipiazza94.github.io/Dashboards_INE/ia-y-empleo/
 
