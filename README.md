@@ -1,14 +1,12 @@
-# Umbral fiscal de la inmigración en España
+# Dashboards de datos
 
-Cuánto tendría que ganar un inmigrante en España para que sus impuestos y cotizaciones cubran el gasto público que se le imputa, con mapa por provincias, supuestos ajustables y simulador.
+Dashboards interactivos con datos públicos, publicados con GitHub Pages.
 
-**Página:** https://javipiazza94.github.io/umbral-fiscal-inmigracion/
+| Dashboard | Carpeta |
+|---|---|
+| Umbral fiscal de la inmigración en España | [`umbral-fiscal-inmigracion/`](umbral-fiscal-inmigracion/) |
 
-Es un modelo contable, no un dato oficial. En el escenario central el umbral sale en unos 41.900 € brutos al año. Según los supuestos va de unos 8.000 a 54.000 €. La metodología, los límites y las fuentes están al final de la página.
+## Añadir otro
 
-## Contenido
-
-- `index.html`: la página completa, con el modelo y los datos dentro.
-- `datos/`: las tablas que usa el modelo, en JSON.
-
-Datos del INE, la Agencia Tributaria, la IGAE, el Ministerio de Sanidad y la Seguridad Social, consultados el 23 de diciembre de 2026. Mapa del Instituto Geográfico Nacional mediante [es-atlas](https://github.com/martgnz/es-atlas).
+1. Crea una carpeta con su `index.html` y una imagen `vista-previa.png` de 1200 x 630.
+2. Añade una entrada en `dashboards.json`. La portada se actualiza sola.
