@@ -5,7 +5,12 @@
   "hasta_2": 17,
   "mas_de_5": 38,
   "hasta_2_pct": 13.1,
-  "mas_de_5_pct": 29.2
+  "mas_de_5_pct": 29.2,
+  "ij_ofertas": 117,
+  "ij_hasta_2": 40,
+  "ij_5_o_mas": 30,
+  "ij_hasta_2_pct": 34.2,
+  "ij_5_o_mas_pct": 25.6
  },
  {
   "perfil": "Java",
@@ -13,7 +18,12 @@
   "hasta_2": 27,
   "mas_de_5": 48,
   "hasta_2_pct": 15.5,
-  "mas_de_5_pct": 27.6
+  "mas_de_5_pct": 27.6,
+  "ij_ofertas": 182,
+  "ij_hasta_2": 78,
+  "ij_5_o_mas": 37,
+  "ij_hasta_2_pct": 42.9,
+  "ij_5_o_mas_pct": 20.3
  },
  {
   "perfil": "Python",
@@ -21,7 +31,12 @@
   "hasta_2": 47,
   "mas_de_5": 33,
   "hasta_2_pct": 22.3,
-  "mas_de_5_pct": 15.6
+  "mas_de_5_pct": 15.6,
+  "ij_ofertas": 256,
+  "ij_hasta_2": 82,
+  "ij_5_o_mas": 55,
+  "ij_hasta_2_pct": 32.0,
+  "ij_5_o_mas_pct": 21.5
  },
  {
   "perfil": "Todo el empleo informático",
@@ -29,6 +44,11 @@
   "hasta_2": 391,
   "mas_de_5": 313,
   "hasta_2_pct": 24.8,
-  "mas_de_5_pct": 19.9
+  "mas_de_5_pct": 19.9,
+  "ij_ofertas": 2053,
+  "ij_hasta_2": 979,
+  "ij_5_o_mas": 352,
+  "ij_hasta_2_pct": 47.7,
+  "ij_5_o_mas_pct": 17.1
  }
 ]

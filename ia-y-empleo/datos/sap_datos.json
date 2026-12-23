@@ -14,6 +14,27 @@
   "url": "https://www.unir.net/revista/ingenieria/certificacion-sap-se-consolida-motor-empleabilidad-economia-digital/"
  },
  {
+  "tema": "Quién pide SAP",
+  "dato": "1.086 ofertas lo mencionan: 316 de administración, 154 de compras y logística y 117 de informática",
+  "fuente": "InfoJobs, 23 de diciembre de 2026",
+  "limite": "Basta con que la palabra salga en la oferta. No todas son para trabajar en SAP.",
+  "url": "https://www.infojobs.net/ofertas-trabajo/sap"
+ },
+ {
+  "tema": "Palabra júnior o beca en el título",
+  "dato": "11 de unas 600 ofertas con SAP en el título. En Java, 8 de unas 300",
+  "fuente": "Indeed, 23 de diciembre de 2026",
+  "limite": "Indeed redondea los totales, y muchas ofertas no dicen el nivel en el título.",
+  "url": "https://es.indeed.com/jobs?q=title%3Asap&l=Espa%C3%B1a"
+ },
+ {
+  "tema": "Presencia en Manfred",
+  "dato": "Ninguna oferta activa con SAP en el título y una cerrada",
+  "fuente": "Manfred, 23 de diciembre de 2026",
+  "limite": "Es un portal centrado en desarrollo de producto. No representa el mercado SAP.",
+  "url": "https://www.getmanfred.com/ofertas-empleo?onlyActive=false&text=SAP"
+ },
+ {
   "tema": "Tiempo para cubrir una vacante",
   "dato": "59 días de media",
   "fuente": "Experis, SAP y AUSAPE, mayo de 2026",
